@@ -14,5 +14,5 @@
       "unknown"
     ]
   },
-  "ignorePatterns": ["**/*.css.d.ts", "generated/**", "public/**"]
+  "ignorePatterns": ["**/*.css.d.ts", "generated/**", "docs/**"]
 }
