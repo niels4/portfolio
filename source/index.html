@@ -260,31 +260,40 @@
         <p class="kicker" data-reveal>Custom Tooling</p>
         <h2 id="wtr-title" data-reveal>WebSocket Text Relay</h2>
         <p class="lead" data-reveal>
-          It sends your edits from the editor to the browser as you type, so you see each change without
-          saving the file or reloading the page.
+          Before building AI tools, I created text editor plugins to speed up my development. I wanted to reduce the
+          time between changing code and seeing the result in the browser until updates happened instantly, without
+          saving a file or reloading the page. After several iterations, the end result is WebSocket Text Relay.
         </p>
 
-        <div class="relay-shot" data-reveal>
-          <img src="./images/wtr-screenshot.png" width="1216" height="778" loading="lazy"
-            alt="The relay's status page: connected editors on the left, front-end clients on the right and a live activity graph between them" />
-        </div>
+        <figure class="relay-figure" data-reveal>
+          <div class="relay-shot">
+            <img src="./images/wtr-screenshot.png" width="1216" height="778" loading="lazy"
+              alt="The relay's status page: connected editors on the left, front-end clients on the right and a live activity graph between them" />
+          </div>
+          <figcaption class="shot-caption">
+            The live status UI available while the plugin is running, showing connected editors, browser clients, and
+            real-time edit activity.
+          </figcaption>
+        </figure>
 
         <ul class="proof-lines">
           <li data-reveal>
-            I built it to tune the ProtectWise visuals, where even a 5-second rebuild broke the flow of
-            several changes a second.
+            The idea started while tuning the ProtectWise visuals, where even a 5-second rebuild broke the flow of
+            making several visual tweaks a second.
           </li>
           <li data-reveal>
-            It started as a Vim hack on my machine. I rebuilt it as a
+            What began as a custom Vim plugin evolved into a
             <a href="https://github.com/niels4/websocket-text-relay" target="_blank" rel="noopener">language server</a>
             with
             <a href="https://github.com/niels4/websocket-text-relay.nvim" target="_blank" rel="noopener">Neovim</a>,
-            <a href="https://github.com/niels4/websocket-text-relay-vscode" target="_blank" rel="noopener">VS Code</a>
+            <a href="https://github.com/niels4/websocket-text-relay-vscode" target="_blank" rel="noopener">VS Code</a>,
             and
             <a href="https://github.com/niels4/vite-plugin-websocket-text-relay" target="_blank" rel="noopener">Vite</a>
-            plugins so any web developer can use it.
+            plugins that stream unsaved edits to the browser.
           </li>
-          <li data-reveal>I still use it: MathViz was prototyped with it, and the status page above was built on it.
+          <li data-reveal>
+            It powers my daily workflow: MathViz was built with it, and the status UI above was built on it too,
+            updating live as I edited its own code.
           </li>
         </ul>
         <p class="lead" data-reveal>
