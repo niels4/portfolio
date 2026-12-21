@@ -1,330 +1,477 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niels Nielsen</title>
+    <meta
+      name="description"
+      content="Niels Nielsen is a software engineer who builds streaming data pipelines along with interfaces and visualizations that feel effortless and invite you to explore."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon-Duk7PZEJ.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32-BWasWDPu.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16-MSj1VrQa.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon-ZQmQ9wnU.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="theme-color" content="#020a0f" />
+    <script>
+      // Runs before first paint: mark the page as animated, so nothing flashes.
+      if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        document.documentElement.classList.add("motion")
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-CogKFzXa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DOr0y9Qm.css">
+  </head>
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Niels Nielsen</title>
-  <meta name="description"
-    content="Niels Nielsen is a software engineer who builds streaming data pipelines along with interfaces and visualizations that feel effortless and invite you to explore." />
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon-Duk7PZEJ.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32-BWasWDPu.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16-MSj1VrQa.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon-ZQmQ9wnU.png" />
-  <link rel="manifest" href="./site.webmanifest" />
-  <meta name="theme-color" content="#020a0f" />
-  <script>
-    // Runs before first paint: mark the page as animated, so nothing flashes.
-    if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
-      document.documentElement.classList.add("motion")
-    }
-  </script>
-  <script type="module" crossorigin src="./assets/index-BLWgLlOF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-33Ju-AOQ.css">
-</head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <a class="brand" href="#top">Niels Nielsen</a>
-    <nav class="site-nav" aria-label="Sections">
-      <ul>
-        <li><a href="#top">Intro</a></li>
-        <li><a href="#protectwise">ProtectWise</a></li>
-        <li><a href="#math-viz">MathViz</a></li>
-        <li><a href="#text-relay">Text Relay</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="header-tools">
-      <a class="icon-link" href="https://www.linkedin.com/in/niels4/" target="_blank" rel="noopener"
-        aria-label="LinkedIn">
-        <span class="icon icon-linkedin" aria-hidden="true"></span>
-      </a>
-      <a class="icon-link" href="https://github.com/niels4" target="_blank" rel="noopener" aria-label="GitHub">
-        <span class="icon icon-github" aria-hidden="true"></span>
-      </a>
-    </div>
-  </header>
-
-  <main id="main">
-    <section id="top" class="view view-hero" aria-labelledby="hero-title">
-      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <h1 id="hero-title" class="hero-title">Ship software<span class="sr-only">.</span> <span class="nowrap">Win
-            customers</span></h1>
-        <p class="hero-sub" data-reveal>
-          I'm Niels, a software engineer. I ship award-winning user interfaces and the public APIs that drive them.
-        </p>
-        <p class="hero-actions" data-reveal>
-          <a class="button" href="mailto:niels.nielsen@gmail.com" draggable="false"
-            data-copyable>niels.nielsen@gmail.com</a>
-          <a class="text-link" href="#protectwise">See the work <span aria-hidden="true">&darr;</span></a>
-        </p>
-        <p class="sr-only" id="hero-canvas-text">
-          Decorative plot: a grid with axes and three curves, a wave, a parabola and a cubic. The wave
-          stretches and shifts as the pointer moves.
-        </p>
-      </div>
-    </section>
-
-    <section id="protectwise" class="view" aria-labelledby="pw-title">
-      <div class="container">
-        <p class="kicker" data-reveal>End-to-End Ownership</p>
-        <h2 id="pw-title" data-reveal>ProtectWise</h2>
-
-        <div class="pull-quotes">
-          <figure class="pull-quote" data-reveal>
-            <blockquote
-              cite="https://www.forbes.com/sites/davealtavilla/2016/02/26/cloud-security-start-up-protectwise-records-network-traffic-and-thwarts-threats-with-a-killer-ui/">
-              <p>&ldquo;What could be one of the best security analysis dashboards I&rsquo;ve ever seen.&rdquo;</p>
-            </blockquote>
-            <figcaption>
-              <a href="https://www.forbes.com/sites/davealtavilla/2016/02/26/cloud-security-start-up-protectwise-records-network-traffic-and-thwarts-threats-with-a-killer-ui/"
-                target="_blank" rel="noopener">Forbes</a>
-            </figcaption>
-          </figure>
-
-          <figure class="pull-quote" data-reveal>
-            <blockquote cite="https://www.eweek.com/networking/protectwise-product-overview-and-analysis/">
-              <p>&ldquo;The UI on its own could be the wedge to get into opportunities.&rdquo;</p>
-            </blockquote>
-            <figcaption>
-              <a href="https://www.eweek.com/networking/protectwise-product-overview-and-analysis/" target="_blank"
-                rel="noopener">451 Research</a>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="video-facade" data-reveal data-video-id="GDNJVYDV2Xc">
-          <button type="button" class="video-play" aria-label="Play the ProtectWise video">
-            <img src="./assets/protectwise-hud-1920-BYs-Qmjq.webp"
-              srcset="./assets/protectwise-hud-960-Ybmd2I2r.webp 960w, ./assets/protectwise-hud-1920-BYs-Qmjq.webp 1920w"
-              sizes="(min-width: 900px) 800px, 100vw" width="1920" height="1080"
-              alt="The ProtectWise HUD: live traffic graphs, a radial connection gauge over a world map, threat counts and priority events"
-              decoding="async" />
-            <span class="play-icon" aria-hidden="true"></span>
-          </button>
-        </div>
-
-        <ul class="proof-lines">
-          <li data-reveal>
-            Hired by the founders as their first UI engineer, I wrote version one of the UI and its
-            customer-facing API. As tech lead, I hired the engineers who came next and had each of them
-            shipping to production on day one.
-          </li>
-          <li data-reveal>
-            I designed the Visualizer with
-            <a href="https://www.mn8studio.com/" target="_blank" rel="noopener">Jake Sargeant</a>, the
-            effects artist behind
-            <a href="https://www.imdb.com/name/nm2681088/" target="_blank" rel="noopener">TRON: Legacy and Oblivion</a>.
-            Kafka streams fed the browser live over WebSockets. Three.js drew thousands of elements at
-            60 FPS.
-          </li>
-          <li data-reveal>
-            <a href="https://techcrunch.com/2015/11/17/cloud-cybersecurity-firm-protectwise-raises-20m-series-b/"
-              target="_blank" rel="noopener">TechCrunch</a>
-            named the Visualizer one of the company's two distinguishing factors, and
-            <a href="https://www.scworld.com/product-test/protectwise-cloud-network-dvr" target="_blank"
-              rel="noopener">SC Media</a>'s
-            reviewer wrote: &ldquo;Never, in 52 years in this field, have I seen a collection of dashboards
-            that even comes close.&rdquo;
-          </li>
-          <li data-reveal>
-            <a href="https://cdn.featuredcustomers.com/CustomerCaseStudy.document/ProtectWise_Case_Study_Streaming_Media_Netflix_v3_2.pdf"
-              target="_blank" rel="noopener">Netflix was our first paying customer</a>.
-            Universal Music Group, Motorola Mobility, Surescripts and Pandora followed. Our platform
-            <a href="https://www.fastcompany.com/3063737/how-this-cloud-based-security-tool-protected-the-superbowl-from-hackers"
-              target="_blank" rel="noopener">protected Super Bowl 50</a>
-            in 2016, the year
-            <a href="https://siliconangle.com/2017/01/18/cybersecurity-outfit-protectwise-closes-25m-series-b-round/"
-              target="_blank" rel="noopener">our customer base more than doubled</a>.
-          </li>
-          <li data-reveal>
-            We were a
-            <a href="https://www.prnewswire.com/news-releases/protectwise-named-a-gartner-2015-cool-vendor-in-cloud-security-services-300078670.html"
-              target="_blank" rel="noopener">Gartner Cool Vendor</a>
-            in 2015, an
-            <a href="https://intelligencecommunitynews.com/rsa-conference-announces-finalists-for-innovation-sandbox-contest-2016/"
-              target="_blank" rel="noopener">RSA Conference Innovation Sandbox finalist</a>
-            in 2016, a
-            <a href="https://intelligencecommunitynews.com/sinet-announces-16-most-innovative-cybersecurity-technologies-of-2016/"
-              target="_blank" rel="noopener">SINET 16</a>
-            pick in 2016 and 2017, and an inductee of
-            <a href="https://www.prnewswire.com/news-releases/protectwise-inducted-into-sc-media-innovators-hall-of-fame-300776623.html"
-              target="_blank" rel="noopener">SC Media's Innovators Hall of Fame</a>
-            in 2019.
-          </li>
-          <li data-reveal>
-            The team grew from
-            <a href="https://www.infoworld.com/article/2236164/security-startup-records-a-years-worth-of-network-data.html"
-              target="_blank" rel="noopener">30 people at our 2015 launch</a>
-            to
-            <a href="https://www.builtincolorado.com/articles/top-100-digital-companies-colorado-2017-prd"
-              target="_blank" rel="noopener">95 in 2017</a>,
-            backed by
-            <a href="https://techcrunch.com/2017/01/18/cloud-security-startup-protectwise-raises-another-25-million/"
-              target="_blank" rel="noopener">$67M in venture funding</a>,
-            and
-            <a href="https://www.globenewswire.com/news-release/2019/03/01/1745572/0/en/verizon-acquires-protectwise-inc-expanding-network-detection-and-response-services-for-business-customers.html"
-              target="_blank" rel="noopener">Verizon acquired us</a>
-            in 2019.
-          </li>
+    <header class="site-header">
+      <a class="brand" href="#top">Niels Nielsen</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#top">Intro</a></li>
+          <li><a href="#protectwise">ProtectWise</a></li>
+          <li><a href="#math-viz">MathViz</a></li>
+          <li><a href="#text-relay">Text Relay</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </section>
-
-    <section id="math-viz" class="view" aria-labelledby="mv-title">
-      <div class="container">
-        <p class="kicker" data-reveal>Modern AI Workflows</p>
-        <h2 id="mv-title" data-reveal>MathViz</h2>
-        <p class="lead" data-reveal>
-          I created MathViz because I needed a project with complex UI interactions to build and demonstrate my AI
-          workflow. MathViz has drag interactions, a canvas component, and a full mobile view: features that often feel
-          janky when AI agents build them on their own.
-        </p>
-
-        <a class="viewer-shot" href="https://niels4.github.io/math-viz/#function-viewer" target="_blank" rel="noopener"
-          data-reveal>
-          <img src="./assets/math-viz-viewer-960-CxvVONYW.webp"
-            srcset="./assets/math-viz-viewer-960-CxvVONYW.webp 960w, ./assets/math-viz-viewer-1920-BEO_3-RY.webp 1920w"
-            sizes="(min-width: 900px) 800px, 100vw" width="1920" height="1080" loading="lazy"
-            alt="The Function Viewer: the curve of x cubed, scaled and shifted away from a dashed plain x cubed, with its point P at (2, 4.7), beside the function picker and the transform controls"
-            decoding="async" />
+      </nav>
+      <div class="header-tools">
+        <a
+          class="icon-link"
+          href="https://www.linkedin.com/in/niels4/"
+          target="_blank"
+          rel="noopener"
+          aria-label="LinkedIn"
+        >
+          <span class="icon icon-linkedin" aria-hidden="true"></span>
         </a>
+        <a
+          class="icon-link"
+          href="https://github.com/niels4"
+          target="_blank"
+          rel="noopener"
+          aria-label="GitHub"
+        >
+          <span class="icon icon-github" aria-hidden="true"></span>
+        </a>
+      </div>
+    </header>
 
-        <h3 data-reveal>How it was built</h3>
-        <div class="steps-wrap" data-reveal>
-          <svg class="steps-line" viewBox="0 0 600 4" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            <path d="M0 2 H600" />
-          </svg>
-          <ol class="steps">
-            <li>
-              <a href="https://niels4.github.io/math-viz/#dev/concept" target="_blank" rel="noopener">
-                <span class="step-n">01</span>
-                <span class="step-name">Concept &amp; Prototype</span>
-                <span class="step-text">Six concept images, three fonts, six color themes, and a React prototype for
-                  behavior hard to describe in a spec.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://niels4.github.io/math-viz/#dev/figma" target="_blank" rel="noopener">
-                <span class="step-n">02</span>
-                <span class="step-name">Figma &amp; Anti-Jank</span>
-                <span class="step-text">A UX agent designed 13 rounds in Figma, merged the best ideas into one spec,
-                  and paired it with rules to prevent UI jank.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://niels4.github.io/math-viz/#dev/web-app" target="_blank" rel="noopener">
-                <span class="step-n">03</span>
-                <span class="step-name">Gemini Web App</span>
-                <span class="step-text">A Gemini coding agent built the React and Canvas app from the spec, backed by
-                  cross-browser anti-jank tests.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://niels4.github.io/math-viz/#dev/mobile" target="_blank" rel="noopener">
-                <span class="step-n">04</span>
-                <span class="step-name">Mobile &amp; Touch</span>
-                <span class="step-text">Dedicated portrait and landscape phone layouts, on-plane swipe tapes, pinch
-                  zoom, and iOS Safari touch guards.</span>
-              </a>
-            </li>
-          </ol>
+    <main id="main">
+      <section id="top" class="view view-hero" aria-labelledby="hero-title">
+        <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <h1 id="hero-title" class="hero-title">
+            Ship software<span class="sr-only">.</span> <span class="nowrap">Win customers</span>
+          </h1>
+          <p class="hero-sub" data-reveal>
+            I'm Niels, a software engineer. I ship award-winning user interfaces and the public APIs that
+            drive them.
+          </p>
+          <p class="hero-actions" data-reveal>
+            <a class="button" href="mailto:niels.nielsen@gmail.com" draggable="false" data-copyable
+              >niels.nielsen@gmail.com</a
+            >
+            <a class="text-link" href="#protectwise">See the work <span aria-hidden="true">&darr;</span></a>
+          </p>
+          <p class="sr-only" id="hero-canvas-text">
+            Decorative plot: a grid with axes and three curves, a wave, a parabola and a cubic. The wave
+            stretches and shifts as the pointer moves.
+          </p>
         </div>
+      </section>
 
-        <p class="split" data-reveal>
-          In order to successfully create a UI with AI, you have to go beyond Markdown
-          files. Directing an agent to first work through the design in Figma allows for much clearer visual direction
-          before any code has been written. Additional tests and validation steps are created to find issues that AI
-          agents often don't catch, such as clickable elements changing size or position as a user moves their
-          mouse around. The end result is an AI workflow that can reliably produce UIs that look and feel great.
-        </p>
-        <p data-reveal>
-          <a class="button" href="https://niels4.github.io/math-viz/" target="_blank" rel="noopener">Open the live
-            app</a>
-        </p>
-        <p class="lead" data-reveal>
-          View
-          <a href="https://www.figma.com/design/yj7gdCaBuQw4X2806iUHRc/MathViz?node-id=616-27218&amp;p=f"
-            target="_blank" rel="noopener">the design in Figma</a>, or read
-          <a href="https://github.com/niels4/math-viz" target="_blank" rel="noopener">the code on GitHub</a>.
-        </p>
-      </div>
-    </section>
+      <section id="protectwise" class="view" aria-labelledby="pw-title">
+        <div class="container">
+          <p class="kicker" data-reveal>End-to-End Ownership</p>
+          <h2 id="pw-title" data-reveal>ProtectWise</h2>
 
-    <section id="text-relay" class="view" aria-labelledby="wtr-title">
-      <div class="container">
-        <p class="kicker" data-reveal>Custom Tooling</p>
-        <h2 id="wtr-title" data-reveal>WebSocket Text Relay</h2>
-        <p class="lead" data-reveal>
-          Before building AI tools, I created text editor plugins to speed up my development. I wanted to reduce the
-          time between changing code and seeing the result in the browser until updates happened instantly, without
-          saving a file or reloading the page. After several iterations, the end result is WebSocket Text Relay.
-        </p>
+          <div class="pull-quotes">
+            <figure class="pull-quote" data-reveal>
+              <blockquote
+                cite="https://www.forbes.com/sites/davealtavilla/2016/02/26/cloud-security-start-up-protectwise-records-network-traffic-and-thwarts-threats-with-a-killer-ui/"
+              >
+                <p>
+                  &ldquo;What could be one of the best security analysis dashboards I&rsquo;ve ever
+                  seen.&rdquo;
+                </p>
+              </blockquote>
+              <figcaption>
+                <a
+                  href="https://www.forbes.com/sites/davealtavilla/2016/02/26/cloud-security-start-up-protectwise-records-network-traffic-and-thwarts-threats-with-a-killer-ui/"
+                  target="_blank"
+                  rel="noopener"
+                  >Forbes</a
+                >
+              </figcaption>
+            </figure>
 
-        <figure class="relay-figure" data-reveal>
-          <div class="relay-shot">
-            <img src="./assets/wtr-screenshot-CODImfeg.png" width="1216" height="778" loading="lazy"
-              alt="The relay's status page: connected editors on the left, front-end clients on the right and a live activity graph between them" />
+            <figure class="pull-quote" data-reveal>
+              <blockquote cite="https://www.eweek.com/networking/protectwise-product-overview-and-analysis/">
+                <p>&ldquo;The UI on its own could be the wedge to get into opportunities.&rdquo;</p>
+              </blockquote>
+              <figcaption>
+                <a
+                  href="https://www.eweek.com/networking/protectwise-product-overview-and-analysis/"
+                  target="_blank"
+                  rel="noopener"
+                  >451 Research</a
+                >
+              </figcaption>
+            </figure>
           </div>
-          <figcaption class="shot-caption">
-            The live status UI available while the plugin is running, showing connected editors, browser clients, and
-            real-time edit activity.
-          </figcaption>
-        </figure>
 
-        <ul class="proof-lines">
-          <li data-reveal>
-            The idea started while tuning the ProtectWise visuals, where even a 5-second rebuild broke the flow of
-            making several visual tweaks a second.
-          </li>
-          <li data-reveal>
-            What began as a custom Vim plugin evolved into a
-            <a href="https://github.com/niels4/websocket-text-relay" target="_blank" rel="noopener">language server</a>
-            with
-            <a href="https://github.com/niels4/websocket-text-relay.nvim" target="_blank" rel="noopener">Neovim</a>,
-            <a href="https://github.com/niels4/websocket-text-relay-vscode" target="_blank" rel="noopener">VS Code</a>,
-            and
-            <a href="https://github.com/niels4/vite-plugin-websocket-text-relay" target="_blank" rel="noopener">Vite</a>
-            plugins that stream unsaved edits to the browser.
-          </li>
-          <li data-reveal>
-            It powers my daily workflow: MathViz was built with it, and the status UI above was built on it too,
-            updating live as I edited its own code.
-          </li>
-        </ul>
-        <p class="lead" data-reveal>
-          Read
-          <a href="https://github.com/niels4/websocket-text-relay" target="_blank" rel="noopener">the code on
-            GitHub</a>.
-        </p>
-      </div>
-    </section>
+          <div class="video-facade" data-reveal data-video-id="GDNJVYDV2Xc">
+            <button type="button" class="video-play" aria-label="Play the ProtectWise video">
+              <img
+                src="./assets/protectwise-hud-1920-BYs-Qmjq.webp"
+                srcset="./assets/protectwise-hud-960-Ybmd2I2r.webp 960w, ./assets/protectwise-hud-1920-BYs-Qmjq.webp 1920w"
+                sizes="(min-width: 900px) 800px, 100vw"
+                width="1920"
+                height="1080"
+                alt="The ProtectWise HUD: live traffic graphs, a radial connection gauge over a world map, threat counts and priority events"
+                decoding="async"
+              />
+              <span class="play-icon" aria-hidden="true"></span>
+            </button>
+          </div>
 
-    <section id="contact" class="view view-close" aria-labelledby="contact-title">
-      <div class="container">
-        <h2 id="contact-title" class="close-title" data-reveal>
-          <span>Anyone can make a chat box.</span>
-          <span>Let&rsquo;s build what your competitors will be chasing.</span>
-        </h2>
-        <div data-reveal>
-          <ul class="close-links">
-            <li>
-              <a href="https://www.linkedin.com/in/niels4/" target="_blank" rel="noopener">LinkedIn</a>
+          <ul class="proof-lines">
+            <li data-reveal>
+              Hired by the founders as their first UI engineer, I wrote version one of the UI and its
+              customer-facing API. As tech lead, I hired the engineers who came next and had each of them
+              shipping to production on day one.
             </li>
-            <li>
-              <a href="mailto:niels.nielsen@gmail.com" draggable="false" data-copyable>niels.nielsen@gmail.com</a>
+            <li data-reveal>
+              I designed the Visualizer with
+              <a href="https://www.mn8studio.com/" target="_blank" rel="noopener">Jake Sargeant</a>, the
+              effects artist behind
+              <a href="https://www.imdb.com/name/nm2681088/" target="_blank" rel="noopener"
+                >TRON: Legacy and Oblivion</a
+              >. Kafka streams fed the browser live over WebSockets. Three.js drew thousands of elements at 60
+              FPS.
+            </li>
+            <li data-reveal>
+              <a
+                href="https://techcrunch.com/2015/11/17/cloud-cybersecurity-firm-protectwise-raises-20m-series-b/"
+                target="_blank"
+                rel="noopener"
+                >TechCrunch</a
+              >
+              named the Visualizer one of the company's two distinguishing factors, and
+              <a
+                href="https://www.scworld.com/product-test/protectwise-cloud-network-dvr"
+                target="_blank"
+                rel="noopener"
+                >SC Media</a
+              >'s reviewer wrote: &ldquo;Never, in 52 years in this field, have I seen a collection of
+              dashboards that even comes close.&rdquo;
+            </li>
+            <li data-reveal>
+              <a
+                href="https://cdn.featuredcustomers.com/CustomerCaseStudy.document/ProtectWise_Case_Study_Streaming_Media_Netflix_v3_2.pdf"
+                target="_blank"
+                rel="noopener"
+                >Netflix was our first paying customer</a
+              >. Universal Music Group, Motorola Mobility, Surescripts and Pandora followed. Our platform
+              <a
+                href="https://www.fastcompany.com/3063737/how-this-cloud-based-security-tool-protected-the-superbowl-from-hackers"
+                target="_blank"
+                rel="noopener"
+                >protected Super Bowl 50</a
+              >
+              in 2016, the year
+              <a
+                href="https://siliconangle.com/2017/01/18/cybersecurity-outfit-protectwise-closes-25m-series-b-round/"
+                target="_blank"
+                rel="noopener"
+                >our customer base more than doubled</a
+              >.
+            </li>
+            <li data-reveal>
+              We were a
+              <a
+                href="https://www.prnewswire.com/news-releases/protectwise-named-a-gartner-2015-cool-vendor-in-cloud-security-services-300078670.html"
+                target="_blank"
+                rel="noopener"
+                >Gartner Cool Vendor</a
+              >
+              in 2015, an
+              <a
+                href="https://intelligencecommunitynews.com/rsa-conference-announces-finalists-for-innovation-sandbox-contest-2016/"
+                target="_blank"
+                rel="noopener"
+                >RSA Conference Innovation Sandbox finalist</a
+              >
+              in 2016, a
+              <a
+                href="https://intelligencecommunitynews.com/sinet-announces-16-most-innovative-cybersecurity-technologies-of-2016/"
+                target="_blank"
+                rel="noopener"
+                >SINET 16</a
+              >
+              pick in 2016 and 2017, and an inductee of
+              <a
+                href="https://www.prnewswire.com/news-releases/protectwise-inducted-into-sc-media-innovators-hall-of-fame-300776623.html"
+                target="_blank"
+                rel="noopener"
+                >SC Media's Innovators Hall of Fame</a
+              >
+              in 2019.
+            </li>
+            <li data-reveal>
+              The team grew from
+              <a
+                href="https://www.infoworld.com/article/2236164/security-startup-records-a-years-worth-of-network-data.html"
+                target="_blank"
+                rel="noopener"
+                >30 people at our 2015 launch</a
+              >
+              to
+              <a
+                href="https://www.builtincolorado.com/articles/top-100-digital-companies-colorado-2017-prd"
+                target="_blank"
+                rel="noopener"
+                >95 in 2017</a
+              >, backed by
+              <a
+                href="https://techcrunch.com/2017/01/18/cloud-security-startup-protectwise-raises-another-25-million/"
+                target="_blank"
+                rel="noopener"
+                >$67M in venture funding</a
+              >, and
+              <a
+                href="https://www.globenewswire.com/news-release/2019/03/01/1745572/0/en/verizon-acquires-protectwise-inc-expanding-network-detection-and-response-services-for-business-customers.html"
+                target="_blank"
+                rel="noopener"
+                >Verizon acquired us</a
+              >
+              in 2019.
             </li>
           </ul>
-          <address class="close-location">Denver, Colorado</address>
         </div>
-      </div>
-    </section>
-  </main>
-</body>
+      </section>
 
+      <section id="math-viz" class="view" aria-labelledby="mv-title">
+        <div class="container">
+          <p class="kicker" data-reveal>Modern AI Workflows</p>
+          <h2 id="mv-title" data-reveal>MathViz</h2>
+          <p class="lead" data-reveal>
+            I created MathViz because I needed a project with complex UI interactions to build and demonstrate
+            my AI workflow. MathViz has drag interactions, a canvas component, and a full mobile view:
+            features that often feel janky when AI agents build them on their own.
+          </p>
+
+          <a
+            class="viewer-shot"
+            href="https://niels4.github.io/math-viz/#function-viewer"
+            target="_blank"
+            rel="noopener"
+            data-reveal
+          >
+            <img
+              src="./assets/math-viz-viewer-960-CxvVONYW.webp"
+              srcset="./assets/math-viz-viewer-960-CxvVONYW.webp 960w, ./assets/math-viz-viewer-1920-BEO_3-RY.webp 1920w"
+              sizes="(min-width: 900px) 800px, 100vw"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              alt="The Function Viewer: the curve of x cubed, scaled and shifted away from a dashed plain x cubed, with its point P at (2, 4.7), beside the function picker and the transform controls"
+              decoding="async"
+            />
+          </a>
+
+          <h3 data-reveal>How it was built</h3>
+          <div class="steps-wrap" data-reveal>
+            <svg
+              class="steps-line"
+              viewBox="0 0 600 4"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M0 2 H600" />
+            </svg>
+            <ol class="steps">
+              <li>
+                <a href="https://niels4.github.io/math-viz/#dev/concept" target="_blank" rel="noopener">
+                  <span class="step-n">01</span>
+                  <span class="step-name">Concept &amp; Prototype</span>
+                  <span class="step-text"
+                    >Six concept images, three fonts, six color themes, and a React prototype for behavior
+                    hard to describe in a spec.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a href="https://niels4.github.io/math-viz/#dev/figma" target="_blank" rel="noopener">
+                  <span class="step-n">02</span>
+                  <span class="step-name">Figma &amp; Anti-Jank</span>
+                  <span class="step-text"
+                    >A UX agent designed 13 rounds in Figma, merged the best ideas into one spec, and paired
+                    it with rules to prevent UI jank.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a href="https://niels4.github.io/math-viz/#dev/web-app" target="_blank" rel="noopener">
+                  <span class="step-n">03</span>
+                  <span class="step-name">Gemini Web App</span>
+                  <span class="step-text"
+                    >A Gemini coding agent built the React and Canvas app from the spec, backed by
+                    cross-browser anti-jank tests.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a href="https://niels4.github.io/math-viz/#dev/mobile" target="_blank" rel="noopener">
+                  <span class="step-n">04</span>
+                  <span class="step-name">Mobile &amp; Touch</span>
+                  <span class="step-text"
+                    >Dedicated portrait and landscape phone layouts, on-plane swipe tapes, pinch zoom, and iOS
+                    Safari touch guards.</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a href="https://niels4.github.io/math-viz/#dev/native" target="_blank" rel="noopener">
+                  <span class="step-n">05</span>
+                  <span class="step-name">Native &amp; Multi-Platform</span>
+                  <span class="step-text"
+                    >A multi-agent Rust swarm ported the app to SDL3, shipping native builds for macOS,
+                    Windows, Linux, iOS, Android, and WebAssembly.</span
+                  >
+                </a>
+              </li>
+            </ol>
+          </div>
+
+          <p class="split" data-reveal>
+            In order to successfully create a UI with AI, you have to go beyond Markdown files. Directing an
+            agent to first work through the design in Figma allows for much clearer visual direction before
+            any code has been written. Additional tests and validation steps are created to find issues that
+            AI agents often don't catch, such as clickable elements changing size or position as a user moves
+            their mouse around. Once the web app and mobile ergonomics were locked in, a multi-model Rust
+            swarm ported the entire spec to native SDL3 builds across desktop, mobile, and WebAssembly.
+          </p>
+          <p class="hero-actions" data-reveal>
+            <a class="button" href="https://niels4.github.io/math-viz/" target="_blank" rel="noopener"
+              >Open the React app</a
+            >
+            <a class="text-link" href="https://niels4.github.io/math-viz-rust/" target="_blank" rel="noopener"
+              >Try the Rust + WASM port <span aria-hidden="true">&rarr;</span></a
+            >
+          </p>
+          <p class="lead" data-reveal>
+            View
+            <a
+              href="https://www.figma.com/design/yj7gdCaBuQw4X2806iUHRc/MathViz?node-id=616-27218&amp;p=f"
+              target="_blank"
+              rel="noopener"
+              >the design in Figma</a
+            >, or read the code on GitHub (<a
+              href="https://github.com/niels4/math-viz"
+              target="_blank"
+              rel="noopener"
+              >React + TypeScript</a
+            >
+            and
+            <a href="https://github.com/niels4/math-viz-rust" target="_blank" rel="noopener">Rust + SDL3</a>).
+          </p>
+        </div>
+      </section>
+
+      <section id="text-relay" class="view" aria-labelledby="wtr-title">
+        <div class="container">
+          <p class="kicker" data-reveal>Custom Tooling</p>
+          <h2 id="wtr-title" data-reveal>WebSocket Text Relay</h2>
+          <p class="lead" data-reveal>
+            Before building AI tools, I created text editor plugins to speed up my development. I wanted to
+            reduce the time between changing code and seeing the result in the browser until updates happened
+            instantly, without saving a file or reloading the page. After several iterations, the end result
+            is WebSocket Text Relay.
+          </p>
+
+          <figure class="relay-figure" data-reveal>
+            <div class="relay-shot">
+              <img
+                src="./assets/wtr-screenshot-CODImfeg.png"
+                width="1216"
+                height="778"
+                loading="lazy"
+                alt="The relay's status page: connected editors on the left, front-end clients on the right and a live activity graph between them"
+              />
+            </div>
+            <figcaption class="shot-caption">
+              The live status UI available while the plugin is running, showing connected editors, browser
+              clients, and real-time edit activity.
+            </figcaption>
+          </figure>
+
+          <ul class="proof-lines">
+            <li data-reveal>
+              The idea started while tuning the ProtectWise visuals, where even a 5-second rebuild broke the
+              flow of making several visual tweaks a second.
+            </li>
+            <li data-reveal>
+              What began as a custom Vim plugin evolved into a
+              <a href="https://github.com/niels4/websocket-text-relay" target="_blank" rel="noopener"
+                >language server</a
+              >
+              with
+              <a href="https://github.com/niels4/websocket-text-relay.nvim" target="_blank" rel="noopener"
+                >Neovim</a
+              >,
+              <a href="https://github.com/niels4/websocket-text-relay-vscode" target="_blank" rel="noopener"
+                >VS Code</a
+              >, and
+              <a
+                href="https://github.com/niels4/vite-plugin-websocket-text-relay"
+                target="_blank"
+                rel="noopener"
+                >Vite</a
+              >
+              plugins that stream unsaved edits to the browser.
+            </li>
+            <li data-reveal>
+              It powers my daily workflow: MathViz was built with it, and the status UI above was built on it
+              too, updating live as I edited its own code.
+            </li>
+          </ul>
+          <p class="lead" data-reveal>
+            Read
+            <a href="https://github.com/niels4/websocket-text-relay" target="_blank" rel="noopener"
+              >the code on GitHub</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="view view-close" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" class="close-title" data-reveal>
+            <span>Anyone can make a chat box.</span>
+            <span>Let&rsquo;s build what your competitors will be chasing.</span>
+          </h2>
+          <div data-reveal>
+            <ul class="close-links">
+              <li>
+                <a href="https://www.linkedin.com/in/niels4/" target="_blank" rel="noopener">LinkedIn</a>
+              </li>
+              <li>
+                <a href="mailto:niels.nielsen@gmail.com" draggable="false" data-copyable
+                  >niels.nielsen@gmail.com</a
+                >
+              </li>
+            </ul>
+            <address class="close-location">Denver, Colorado</address>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
